@@ -1,0 +1,2 @@
+The C++ Standard Template Library (STL) provides containers such as vector, map,
+unordered_map and list, together with algorithms like sort and find.

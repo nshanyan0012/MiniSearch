@@ -1,0 +1,2 @@
+RAII ties resource lifetime to object lifetime. Smart pointers such as unique_ptr
+and shared_ptr release memory automatically when they go out of scope.

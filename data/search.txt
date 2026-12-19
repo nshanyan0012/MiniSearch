@@ -1,0 +1,2 @@
+Search engines build an inverted index that maps every term to the documents
+containing it, then rank documents with TF-IDF or BM25.

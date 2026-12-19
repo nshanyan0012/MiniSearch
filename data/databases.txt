@@ -1,0 +1,2 @@
+A database index speeds up lookups. Hash indexes give constant-time access,
+while B-trees keep data sorted for range queries.
